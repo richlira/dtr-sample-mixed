@@ -1,0 +1,8 @@
+{
+  "name": "dtr-sample-mixed",
+  "version": "0.3.0",
+  "description": "FIXTURE for Docs That Run: steps that need a key or a login, and a real bug in the code.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": { "test": "node --test" }
+}
